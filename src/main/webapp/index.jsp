@@ -70,8 +70,8 @@
 
 <div class="container">
 
-    <h1>StudentHub</h1>
-    <p>Student Management Dashboard</p>
+    <h1>StudentsHub</h1>
+    <p>Students Management Dashboard</p>
 
     <h3>Total Students: ${total}</h3>
 
