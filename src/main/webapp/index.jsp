@@ -6,7 +6,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>StudentHub</title>
+    <title>StudentsHub</title>
 
     <style>
         body {
